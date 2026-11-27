@@ -1,6 +1,7 @@
 # Cycle-1-----1-Simulation-of-star-topology-network
 # 🖧 Network Simulation using Cisco Packet Tracer
-
+# Name: SANDHYA M
+# Reg.No: 212223060240
 ## 🎯 AIM
 To simulate a network with topology using Cisco Packet Tracer and verify connectivity between computers using ICMP.
 
@@ -33,14 +34,14 @@ To simulate a network with topology using Cisco Packet Tracer and verify connect
 
 ## 📊 IP CONNECTIVITY TABLE
 
-| SENDER/RECEIVER | PC0 | PC1 | PC2 | PC3 | PC4 | PC5 |
-|------------------|-----|-----|-----|-----|-----|-----|
-| PC0              |     |     |     |     |     |     |
-| PC1              |     |     |     |     |     |     |
-| PC2              |     |     |     |     |     |     |
-| PC3              |     |     |     |     |     |     |
-| PC4              |     |     |     |     |     |     |
-| PC5              |     |     |     |     |     |     |
+| NAME | IP ADDRESS     | SUBNET MASK     | NETWORK     | CLASS   |
+|------|----------------|-----------------|-------------|---------|
+| PC0  | 192.168.1.10   | 255.255.255.0   | 192.168.1.1 | Class C |
+| PC1  | 192.168.1.30   | 255.255.255.0   | 192.168.1.1 | Class C |
+| PC2  | 192.168.1.20   | 255.255.255.0   | 192.168.1.1 | Class C |
+| PC3  | 192.168.2.20   | 255.255.255.0   | 192.168.1.2 | Class C |
+| PC4  | 192.168.2.30   | 255.255.255.0   | 192.168.1.2 | Class C |
+| PC5  | 192.168.2.10   | 255.255.255.0   | 192.168.1.2 | Class C |
 
 ## 🗺️ NETWORK DIAGRAM
 ---
@@ -73,7 +74,7 @@ C:\> ipconfig /all
 
 ## OUTPUT
 ---
-<img width="1088" height="796" alt="image" src="https://github.com/user-attachments/assets/39cc071d-feae-4f5e-b8a6-f2b7a155daf0" />
+<img width="956" height="911" alt="image" src="https://github.com/user-attachments/assets/266e1cfa-585a-41dc-8758-9c997aec6dc0" />
 
 ## RESULT
 Thus the computers in same network are able to communicate with each other and the communication between them were verified
